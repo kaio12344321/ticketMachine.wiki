@@ -5,6 +5,6 @@ Atividade Ticket Machine da matéria CC8550 - Simulação e Teste de Software
  Integrantes | R.A  
 -- | --
 Nicolas Moretti Trevizam | R.A.: 22.120.011-6
-Kaio Henrique  | R.A.: 22.120.041-3
+Kaio Henrique da Silva Souza | R.A.: 22.218.036-6
 
 
