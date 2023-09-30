@@ -1,3 +1,6 @@
+0. Dupla Responsável
+> 0.1 [Dupla](https://github.com/kaio12344321/ticketMachine/wiki/Dupla)
+
 1. Engenharia de Requisitos
 >  1.1 [Requisitos ](https://github.com/kaio12344321/ticketMachine/wiki/Requisitos)
 
