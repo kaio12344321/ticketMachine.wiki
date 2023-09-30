@@ -1,0 +1,1 @@
+![image](https://github.com/kaio12344321/ticketMachine/assets/99926032/8c3b60d5-bd69-43b2-82da-ef977ee218b0)
